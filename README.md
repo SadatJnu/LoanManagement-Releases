@@ -16,17 +16,18 @@ An offline-first loan management app for Android. All data stays on the phone, e
 
 | | |
 |---|---|
-| **Version** | **1.11.1+26** |
-| **Released** | 2026-11-23 |
+| **Version** | **1.11.2+27** |
+| **Released** | 2026-12-10 |
 | **Size** | 36.7 MB |
 | **Requires** | Android 7.0 or newer |
-| **SHA-256** | `dab404de6a90c23ad9511bd50e1da6d70871c0e987091b229ffea65e1b84cd45` |
+| **SHA-256** | `736d8cd8b38874a58a6bfd7c230da90ba94571860a2548ad43f884543b886651` |
 
-### [📱 Download Meridian_LoanManagement_Offline_v1.11.1_b26.apk](https://raw.githubusercontent.com/SadatJnu/LoanManagement-Releases/download/Meridian_LoanManagement_Offline_v1.11.1_b26.apk)
+### [📱 Download Meridian_LoanManagement_Offline_v1.11.2_b27.apk](https://raw.githubusercontent.com/SadatJnu/LoanManagement-Releases/download/Meridian_LoanManagement_Offline_v1.11.2_b27.apk)
 
 ### What's new in this version / নতুন কী
 
-- Maintenance update: prepares the app for Google Play. Your data, settings and backups are not changed. / রক্ষণাবেক্ষণ আপডেট: অ্যাপটিকে Google Play-এর জন্য প্রস্তুত করা হয়েছে। আপনার ডেটা, সেটিংস ও ব্যাকআপ অপরিবর্তিত থাকে।
+- Personal Borrowing & Lending: the list now opens with only the records that still have a balance due. Search, or choose a status in Filters, to see fully settled records. / ব্যক্তিগত ধার দেওয়া-নেওয়া: তালিকা খুললে এখন শুধু যেগুলোতে টাকা বাকি সেগুলো দেখায়। পরিশোধিত রেকর্ড দেখতে সার্চ করুন বা Filters-এ Status বাছুন।
+- Automatic backup fix: the backup settings can no longer disappear by themselves. If automatic backup was switched off (for example after a restore), the app now says so on the home screen. If it is off on your phone, set it up again once in Settings > Backup and recovery. / অটো ব্যাকআপ ঠিক করা হয়েছে: ব্যাকআপের সেটিংস আর নিজে থেকে মুছে যাবে না। অটো ব্যাকআপ বন্ধ হয়ে গেলে (যেমন রিস্টোরের পরে) অ্যাপ এখন হোম স্ক্রিনে জানায়। আপনার ফোনে বন্ধ থাকলে Settings > Backup and recovery থেকে একবার আবার চালু করুন।
 
 ---
 
@@ -59,7 +60,7 @@ An offline-first loan management app for Android. All data stays on the phone, e
 
 Windows PowerShell:
 ```powershell
-Get-FileHash .\Meridian_LoanManagement_Offline_v1.11.1_b26.apk -Algorithm SHA256
+Get-FileHash .\Meridian_LoanManagement_Offline_v1.11.2_b27.apk -Algorithm SHA256
 ```
 The result must match the SHA-256 shown for that version (also in the `.sha256` file of each release).
 
@@ -73,7 +74,8 @@ Signing certificate SHA-256: `C7:14:9C:23:8E:68:0A:6A:A3:D1:40:70:BA:02:97:D6:32
 
 | Version | Released | Size | What changed | Download |
 |---|---|---|---|---|
-| **1.11.1+26** **(latest)** | 2026-11-23 | 36.7 MB | Maintenance update: prepares the app for Google Play. Your data, settings and backups are… | [APK](https://raw.githubusercontent.com/SadatJnu/LoanManagement-Releases/download/Meridian_LoanManagement_Offline_v1.11.1_b26.apk) |
+| **1.11.2+27** **(latest)** | 2026-12-10 | 36.7 MB | Personal Borrowing & Lending: the list now opens with only the records that still have a… | [APK](https://raw.githubusercontent.com/SadatJnu/LoanManagement-Releases/download/Meridian_LoanManagement_Offline_v1.11.2_b27.apk) |
+| **1.11.1+26** | 2026-11-23 | 36.7 MB | Maintenance update: prepares the app for Google Play. Your data, settings and backups are… | [APK](https://raw.githubusercontent.com/SadatJnu/LoanManagement-Releases/download/Meridian_LoanManagement_Offline_v1.11.1_b26.apk) |
 | **1.11.0+25** | 2026-11-22 | 36.7 MB | New: Settings > Delete my account. Each user can delete their own account (password + DEL… | [APK](https://raw.githubusercontent.com/SadatJnu/LoanManagement-Releases/download/Meridian_LoanManagement_Offline_v1.11.0_b25.apk) |
 | **1.10.3+24** | 2026-11-11 | 36.6 MB | Fixes "There was a problem parsing the package" during an in-app update: the downloaded a… | [APK](https://raw.githubusercontent.com/SadatJnu/LoanManagement-Releases/download/Meridian_LoanManagement_Offline_v1.10.3_b24.apk) |
 | **1.10.2+23** | 2026-11-11 | 36.6 MB | Hourly Google Drive backups run more reliably: if Android battery optimization is on for… | [APK](https://raw.githubusercontent.com/SadatJnu/LoanManagement-Releases/download/Meridian_LoanManagement_Offline_v1.10.2_b23.apk) |
@@ -93,6 +95,13 @@ Signing certificate SHA-256: `C7:14:9C:23:8E:68:0A:6A:A3:D1:40:70:BA:02:97:D6:32
 
 <details>
 <summary><b>Full release notes of every version / প্রতিটি সংস্করণের বিস্তারিত</b></summary>
+
+### 1.11.2+27 — 2026-12-10
+
+- Personal Borrowing & Lending: the list now opens with only the records that still have a balance due. Search, or choose a status in Filters, to see fully settled records. / ব্যক্তিগত ধার দেওয়া-নেওয়া: তালিকা খুললে এখন শুধু যেগুলোতে টাকা বাকি সেগুলো দেখায়। পরিশোধিত রেকর্ড দেখতে সার্চ করুন বা Filters-এ Status বাছুন।
+- Automatic backup fix: the backup settings can no longer disappear by themselves. If automatic backup was switched off (for example after a restore), the app now says so on the home screen. If it is off on your phone, set it up again once in Settings > Backup and recovery. / অটো ব্যাকআপ ঠিক করা হয়েছে: ব্যাকআপের সেটিংস আর নিজে থেকে মুছে যাবে না। অটো ব্যাকআপ বন্ধ হয়ে গেলে (যেমন রিস্টোরের পরে) অ্যাপ এখন হোম স্ক্রিনে জানায়। আপনার ফোনে বন্ধ থাকলে Settings > Backup and recovery থেকে একবার আবার চালু করুন।
+
+SHA-256: `736d8cd8b38874a58a6bfd7c230da90ba94571860a2548ad43f884543b886651` · [Release page](https://github.com/SadatJnu/LoanManagement-Releases/releases/tag/v1.11.2-build27)
 
 ### 1.11.1+26 — 2026-11-23
 

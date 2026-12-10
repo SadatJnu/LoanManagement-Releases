@@ -1,5 +1,27 @@
 [
   {
+    "versionName": "1.11.2",
+    "buildNumber": 27,
+    "version": "1.11.2+27",
+    "tag": "v1.11.2-build27",
+    "apkName": "Meridian_LoanManagement_Offline_v1.11.2_b27.apk",
+    "apkUrl": "https://raw.githubusercontent.com/SadatJnu/LoanManagement-Releases/download/Meridian_LoanManagement_Offline_v1.11.2_b27.apk",
+    "sha256": "736d8cd8b38874a58a6bfd7c230da90ba94571860a2548ad43f884543b886651",
+    "sizeBytes": 38489048,
+    "releaseNotes": "Personal Borrowing & Lending: the list now opens with only the records that still have a balance due. Search, or choose a status in Filters, to see fully settled records. / ব্যক্তিগত ধার দেওয়া-নেওয়া: তালিকা খুললে এখন শুধু যেগুলোতে টাকা বাকি সেগুলো দেখায়। পরিশোধিত রেকর্ড দেখতে সার্চ করুন বা Filters-এ Status বাছুন।\nAutomatic backup fix: the backup settings can no longer disappear by themselves. If automatic backup was switched off (for example after a restore), the app now says so on the home screen. If it is off on your phone, set it up again once in Settings > Backup and recovery. / অটো ব্যাকআপ ঠিক করা হয়েছে: ব্যাকআপের সেটিংস আর নিজে থেকে মুছে যাবে না। অটো ব্যাকআপ বন্ধ হয়ে গেলে (যেমন রিস্টোরের পরে) অ্যাপ এখন হোম স্ক্রিনে জানায়। আপনার ফোনে বন্ধ থাকলে Settings > Backup and recovery থেকে একবার আবার চালু করুন।",
+    "publishedAt": "2026-12-10T09:13:00Z",
+    "mandatory": true,
+    "apkMirrors": [
+      {
+        "url": "https://github.com/SadatJnu/LoanManagement-Releases/releases/download/v1.11.2-build27/Meridian_LoanManagement_Offline_v1.11.2_b27.apk"
+      },
+      {
+        "url": "https://api.github.com/repos/SadatJnu/LoanManagement-Releases/releases/assets/859563188",
+        "accept": "application/octet-stream"
+      }
+    ]
+  },
+  {
     "versionName": "1.11.1",
     "buildNumber": 26,
     "version": "1.11.1+26",
